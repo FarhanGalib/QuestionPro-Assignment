@@ -15,8 +15,8 @@ A React application built with Vite featuring two independent modules: a filtera
 
 ```bash
 # 1. Clone the repository
-git clone <your-repository-url>
-cd assignment
+git clone https://github.com/FarhanGalib/QuestionPro-Assignment.git
+cd QuestionPro-Assignment
 
 # 2. Install dependencies
 npm install
