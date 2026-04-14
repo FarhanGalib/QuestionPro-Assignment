@@ -1,4 +1,4 @@
-import styles from "./../../pages/Todos.module.css";
+import styles from "./TodoItem.module.css";
 
 export default function TodoItem({ todo, userName }) {
   return (

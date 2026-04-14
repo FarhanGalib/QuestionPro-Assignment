@@ -30,7 +30,7 @@ export default function Layout() {
                 `${styles.navLink} ${isActive ? styles.active : ""}`
               }
             >
-              Preview
+              Form Preview
             </NavLink>
           </nav>
         </div>

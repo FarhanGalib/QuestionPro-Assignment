@@ -1,4 +1,4 @@
-import styles from "../../pages/Todos.module.css";
+import styles from "./TodoFilters.module.css";
 
 export default function TodoFilters({
   users,

@@ -1,4 +1,4 @@
-import styles from "../../pages/Todos.module.css";
+import styles from "./Pagination.module.css";
 
 export default function Pagination({ page, totalPages, setPage }) {
   if (totalPages <= 1) return null;

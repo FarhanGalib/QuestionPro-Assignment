@@ -1,11 +1,10 @@
 import { useMemo } from "react";
-import { useTodos } from "../hooks/useTodos";
-import { useUsers } from "../hooks/useUsers";
+import { useTodos, useUsers } from "../../hooks/useTodos";
 
-import { useTodoFilters } from "../hooks/useTodoFIlters";
-import TodoItem from "../components/TodoItem/TodoItem";
-import TodoFilters from "../components/TodoFilters/TodoFilters";
-import Pagination from "../components/Pagination/Pagination";
+import { useTodoFilters } from "../../hooks/useTodoFIlters";
+import TodoItem from "../../components/TodoItem/TodoItem";
+import TodoFilters from "../../components/TodoFilters/TodoFilters";
+import Pagination from "../../components/Pagination/Pagination";
 
 import styles from "./Todos.module.css";
 
